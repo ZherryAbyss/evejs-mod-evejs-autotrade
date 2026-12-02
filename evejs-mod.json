@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade/releases/download/v1.3.0/evejs-autotrade-1.3.0.zip"
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade/releases/download/v1.3.1/evejs-autotrade-1.3.1.zip"
     }
   ],
   "evejsVersions": [
@@ -30,10 +30,10 @@
   ],
   "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade",
   "requiresRestart": true,
-  "sha256": "392efc33f682f229574c00179afdbb3af59e3c2fd057b6dea5eed765ddeb4f76",
-  "sizeBytes": 71355,
+  "sha256": "02eb00296c8566dfe669e60371529b52c8a2967c57ff191299328be5a7a58408",
+  "sizeBytes": 71353,
   "tags": [
     "自动交易"
   ],
-  "version": "1.3.0"
+  "version": "1.3.1"
 }
