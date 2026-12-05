@@ -5,7 +5,7 @@
     "name": "AFFerry"
   },
   "category": "经济",
-  "changelog": "",
+  "changelog": "修复检测不到玩家自建空间站订单的问题",
   "conflicts": [],
   "delisted": false,
   "description": "模拟市场交易：虚拟买/卖家与玩家挂单正常成交（Jita 非玩家参照 + 距离自适应护栏）,详情阅读README.md",
@@ -14,7 +14,7 @@
     {
       "mirror": "github",
       "priority": 1,
-      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade/releases/download/v1.3.1/evejs-autotrade-1.3.1.zip"
+      "url": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade/releases/download/v1.3.3/evejs-autotrade-1.3.3.zip"
     }
   ],
   "evejsVersions": [
@@ -24,16 +24,16 @@
   "highlights": [],
   "history": [],
   "id": "evejs-autotrade",
-  "publishedAt": "2026-12-02",
+  "publishedAt": "2026-12-05",
   "readme": [
     "让一个**虚拟买/卖家**与玩家自己的市场挂单正常成交。玩家看到的是「我的单子被市场吃掉了」，\n背后走的是服务端**原本就在用的那套结算流程**。"
   ],
   "repo": "https://github.com/ZherryAbyss/evejs-mod-evejs-autotrade",
   "requiresRestart": true,
-  "sha256": "02eb00296c8566dfe669e60371529b52c8a2967c57ff191299328be5a7a58408",
-  "sizeBytes": 71353,
+  "sha256": "5428402c4f91aa0fc06ffee01f8ea53c545271a24d77cf28e488db3f57c16529",
+  "sizeBytes": 85600,
   "tags": [
     "自动交易"
   ],
-  "version": "1.3.1"
+  "version": "1.3.3"
 }
